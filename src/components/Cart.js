@@ -36,7 +36,7 @@ const Cart = () => {
         </button>
       </div>
       {cartList.map((item, index) => (
-        <div
+        <div data-testid="cart-item"
           key={index}
           className="flex justify-between items-center py-5 border-b border-gray-100"
         >

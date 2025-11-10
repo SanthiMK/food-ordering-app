@@ -11,7 +11,7 @@ const ItemCard = (props) => {
   };
 
   return (
-    <div>
+    <div data-testid="food-item">
       {items?.map((itemCard) => (
         <div
           key={itemCard?.card?.info?.id}

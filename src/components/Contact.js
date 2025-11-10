@@ -1,5 +1,4 @@
 import { useContext } from "react";
-import { useContext } from "react";
 import userContext from "../utils/userContext";
 
 const Contact = () => {

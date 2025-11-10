@@ -6,7 +6,7 @@ const RestaruntCard = (props) => {
     restarunt; // destructuring restarunt object
   const deliveryTime = restarunt?.sla?.deliveryTime;
   return (
-    <div className="w-52 h-full m-0 p-2.5 cursor-pointer flex flex-col bg-green-200 rounded-xl hover:bg-green-300 transition-all duration-200">
+    <div data-testid="restarunt-card" className="w-52 h-full m-0 p-2.5 cursor-pointer flex flex-col bg-green-200 rounded-xl hover:bg-green-300 transition-all duration-200">
       <img
         className="w-full h-36 mb-1 object-cover rounded-lg shrink-0"
         alt="Restaurant Logo"

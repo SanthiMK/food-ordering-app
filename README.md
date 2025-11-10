@@ -851,3 +851,23 @@ If we create our app using create react app command, react testing library will 
 
 Internally React testing library is using JEST to write testcases
 
+Settingup testing in our app
+
+Install React Testing library
+Install Jest
+Installed babel dependencies 
+configure babel (babel.config.json)
+configure parcel config file(.parcelrc) to disable default babel transpilation
+configure jest:==> creating jest config file== npm init jest/@latest
+
+JS DOM==> when we run the test cased there is no server running, test cases need runtime to run the test cases
+
+JS DOM is like a browser it will give all the features like browser
+
+install jest-environment-jsdom library
+install @babel/preset-react==> this is used to convert jsx into proper HTML.
+install @testing-library/jest-dom
+import "@testing-library/jest-dom" in your component
+
+
+__ are called dunder

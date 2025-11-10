@@ -58,7 +58,7 @@ export const Header = () => {
               to="/cart"
               className="no-underline text-black hover:text-green-400"
             >
-              <span className="text-green-300">🛒</span>({cartCount} items)
+              <span data-testid="cart-count" className="text-green-300">🛒</span>({cartCount} items)
             </Link>
           </li>
           <li className="px-4 py-2 mx-1">
